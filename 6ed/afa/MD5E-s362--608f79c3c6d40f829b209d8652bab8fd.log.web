@@ -1,0 +1,6 @@
+1776794721s 1 https://dandiarchive.s3.amazonaws.com/zarr/3fcbe841-ecd6-40b9-8c40-dc862bc47421/file_create_date/.zarray?versionId=seWSJIJBTrN21it.e1NUtO27q4YCUnw0
+1776794721s 1 https://api.dandiarchive.org/api/zarr/3fcbe841-ecd6-40b9-8c40-dc862bc47421/files?prefix=file_create_date%2F.zarray&download=true
+1776794734s 1 https://dandiarchive.s3.amazonaws.com/zarr/3fcbe841-ecd6-40b9-8c40-dc862bc47421/session_start_time/.zarray?versionId=RDFqQZXqfkhpZFWBZ8Jh1vDFwefFCFen
+1776794734s 1 https://api.dandiarchive.org/api/zarr/3fcbe841-ecd6-40b9-8c40-dc862bc47421/files?prefix=session_start_time%2F.zarray&download=true
+1776797804s 1 https://dandiarchive.s3.amazonaws.com/zarr/3fcbe841-ecd6-40b9-8c40-dc862bc47421/timestamps_reference_time/.zarray?versionId=pkpeP7LlxwNG3lvDFAtaMiGTf2Hilnu0
+1776797804s 1 https://api.dandiarchive.org/api/zarr/3fcbe841-ecd6-40b9-8c40-dc862bc47421/files?prefix=timestamps_reference_time%2F.zarray&download=true
